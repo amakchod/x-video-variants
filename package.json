@@ -1,0 +1,31 @@
+{
+  "name": "x-video-variants",
+  "version": "1.0.0",
+  "description": "List every video, GIF and photo file X (Twitter) stores for a post, with the real resolution of each one.",
+  "type": "module",
+  "bin": {
+    "x-variants": "bin/x-variants.js"
+  },
+  "exports": "./src/lib.js",
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "video",
+    "gif",
+    "mp4",
+    "variants",
+    "cli"
+  ],
+  "homepage": "https://falconsave.com",
+  "license": "MIT"
+}
